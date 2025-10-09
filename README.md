@@ -1,4 +1,4 @@
-# Frameworks_Assignment
+# Frameworks_Project
 # COVID-19 Research Metadata Exploration
 
 This project explores and analyzes the `metadata.csv` file from the **CORD-19 dataset**.  
